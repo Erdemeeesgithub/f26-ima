@@ -1,19 +1,49 @@
-const drinks = [
-    { name: "matcha", emoji: "🍵", cups: 5, price: 6 },
-    { name: "coffee", emoji: "☕", cups: 3, price: 5 },
-    { name: "bubble tea", emoji: "🧋", cups: 2, price: 7 },
-    { name: "strawberry milk", emoji: "🍓", cups: 4, price: 3 },
-    { name: "soda", emoji: "🥤", cups: 1, price: 2 }
-];
-
 const chart = document.getElementById("chart");
 const chartTitle = document.getElementById("chart-title");
 const totalText = document.getElementById("total");
 const cupsBtn = document.getElementById("cups-btn");
 const moneyBtn = document.getElementById("money-btn");
 
-for (const drink of drinks) {
-    drink.money = drink.cups * drink.price;
+let drinks = [];
+
+function parseCSV(text) {
+    const lines = text.trim().split(/\r?\n/);
+    const headers = lines[0].split(",");
+
+    return lines.slice(1).map(function (line) {
+        const values = line.split(",");
+        const record = {};
+        headers.forEach(function (header, i) {
+            record[header] = values[i];
+        });
+        return record;
+    });
+}
+
+async function loadDrinks() {
+    try {
+        const response = await fetch("drinks.csv");
+
+        if (!response.ok) {
+            throw new Error("could not load csv");
+        }
+
+        const text = await response.text();
+        drinks = parseCSV(text);
+
+        for (const drink of drinks) {
+            drink.cups = Number(drink.cups);
+            drink.price = Number(drink.price);
+            drink.money = drink.cups * drink.price;
+        }
+
+        showTotals();
+        showChart("cups");
+
+    } catch (error) {
+        chart.textContent = "couldn't load my drinks";
+        console.error(error);
+    }
 }
 
 function showChart(type) {
@@ -55,13 +85,17 @@ function showChart(type) {
     }
 }
 
-let totalCups = 0;
-let totalMoney = 0;
-for (const drink of drinks) {
-    totalCups = totalCups + drink.cups;
-    totalMoney = totalMoney + drink.money;
+function showTotals() {
+    let totalCups = 0;
+    let totalMoney = 0;
+
+    for (const drink of drinks) {
+        totalCups = totalCups + drink.cups;
+        totalMoney = totalMoney + drink.money;
+    }
+
+    totalText.textContent = "total: " + totalCups + " drinks and $" + totalMoney;
 }
-totalText.textContent = "total: " + totalCups + " drinks and $" + totalMoney;
 
 cupsBtn.addEventListener("click", function () {
     showChart("cups");
@@ -71,4 +105,4 @@ moneyBtn.addEventListener("click", function () {
     showChart("money");
 });
 
-showChart("cups");
+loadDrinks();
