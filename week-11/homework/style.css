@@ -1,0 +1,86 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    background: repeating-linear-gradient(90deg, #FBE3E9 0 40px, #F4C9D3 40px 80px);
+    color: #4A2A1F;
+    padding: 30px;
+}
+
+main {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #FBF3DC;
+    border: 2px solid #4A2A1F;
+    border-radius: 16px;
+}
+
+h1 {
+    font-weight: 400;
+    font-size: 3rem;
+    margin: 0;
+}
+
+h1 em {
+    color: #C98A9B;
+}
+
+h2 {
+    font-weight: 400;
+    font-style: italic;
+}
+
+button {
+    font-family: inherit;
+    padding: 8px 16px;
+    background: #D6DCA6;
+    border: 1px solid #4A2A1F;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #F4C9D3;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.label {
+    width: 150px;
+}
+
+.bar {
+    height: 22px;
+    border-radius: 0 10px 10px 0;
+}
+
+.bar.cups {
+    background: #C98A9B;
+}
+
+.bar.money {
+    background: #9EAA5E;
+}
+
+#total {
+    font-size: 1.2rem;
+}
+
+.note {
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+@media (max-width: 500px) {
+    .row {
+        flex-wrap: wrap;
+    }
+
+    .label {
+        width: 100%;
+    }
+}
