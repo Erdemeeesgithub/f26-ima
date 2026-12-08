@@ -1,5 +1,7 @@
 # Week 13 Field Notes
 
+[Final portfolio](https://erdemeeesgithub.github.io/f26-ima/week-13/)
+
 This week I worked on finishing my portfolio. I added an intro where my name pops in letter by letter like cut-out paper, kind of like the Charlie and Lola intro. You click "come in" to get into the site. I also made a journey page about Ulaanbaatar, Shanghai and New York, and I used my flipping polaroids from last week there.
 
 We learned about localStorage. At first I made the intro only show once, but then I changed it so it shows every time you open the home page because I like it.
