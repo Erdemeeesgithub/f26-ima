@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journey · Phoebe</title>
+    <link rel="icon" href="img/p1.png">
+    <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="journey.css">
+</head>
+
+<body>
+    <div class="gingham"></div>
+    <div class="scallop"></div>
+
+    <nav>
+        <button class="menu-btn" aria-label="menu">☰</button>
+        <div class="nav-left">
+            <a href="index.html">home</a>
+            <a href="index.html#about">about</a>
+            <a href="projects.html">projects</a>
+        </div>
+
+        <a class="logo" href="index.html">phoebe</a>
+
+        <div class="nav-right">
+            <a href="journey.html">journey</a>
+            <a href="https://github.com/Erdemeeesgithub">github</a>
+            <a href="index.html#contact">contact</a>
+        </div>
+    </nav>
+
+    <main class="journey">
+        <p class="small-title">where i've been</p>
+        <h1>my <em>journey</em></h1>
+        <p class="hint">(click or press Enter on a photo to flip it)</p>
+
+        <section class="stop reveal">
+            <polaroid-card place="Ulaanbaatar" photo="img/ub.jpg"
+                story="where i grew up. winters here are crazy cold, but it will always be home.">
+            </polaroid-card>
+            <div class="stop-text">
+                <span class="stop-num">stop 01</span>
+                <h2>Ulaanbaatar</h2>
+                <p>I grew up in Ulaanbaatar, Mongolia. My whole family is from the countryside, and I'm the first
+                    one to go abroad for college. I did all my applications by myself.</p>
+                <span class="ticket-stamp">UB</span>
+            </div>
+        </section>
+
+        <section class="stop flip-side reveal">
+            <polaroid-card place="Shanghai" photo="img/shanghai.jpg"
+                story="two years at NYU Shanghai. i miss the food (and my friends) so much.">
+            </polaroid-card>
+            <div class="stop-text">
+                <span class="stop-num">stop 02</span>
+                <h2>Shanghai</h2>
+                <p>I spent two years at NYU Shanghai studying computer science. I was a treasurer, an orientation
+                    ambassador, and worked at the fitness center. It's where I learned to build things.</p>
+                <span class="ticket-stamp">SH</span>
+            </div>
+        </section>
+
+        <section class="stop reveal">
+            <polaroid-card place="New York" photo="img/nyc.jpg"
+                story="my study away year at NYU Tandon. everything is so fast here.">
+            </polaroid-card>
+            <div class="stop-text">
+                <span class="stop-num">stop 03</span>
+                <h2>New York</h2>
+                <p>Now I'm in New York for a year at NYU Tandon. I'm the Deputy NYU Shanghai Senator here, and I'm
+                    still building things, like this website.</p>
+                <span class="ticket-stamp">NYC</span>
+            </div>
+        </section>
+
+        <p class="next">where to next? ✈︎</p>
+    </main>
+
+    <script src="script.js"></script>
+    <script type="module" src="PolaroidCard.js"></script>
+</body>
+
+</html>
