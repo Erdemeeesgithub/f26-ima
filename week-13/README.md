@@ -1,27 +1,32 @@
 # Week 13 Field Notes
 
 [Final portfolio](https://erdemeeesgithub.github.io/f26-ima/week-13/)
+[Presentation](https://canva.link/rloqk467jp20flr)
 
-This week I worked on finishing my portfolio. I added an intro where my name pops in letter by letter like cut-out paper, kind of like the Charlie and Lola intro. Each letter is its own piece of paper with a different color and tilt, and they wobble a little like stop-motion. You click "come in" and the intro slides up into the site.
+Looking back
 
-I also made a journey page about Ulaanbaatar, Shanghai and New York. I used my flipping polaroids from last week there, so when you click a photo it flips and shows a little story about that city. It was nice to actually reuse something I made before instead of starting over.
+I joined this class in Week 2, and at that point I thought a website was mostly a place to put information. After this semester, I see it more as a way to tell a story. Unlike a book or a video, people can click, flip, scroll and explore it in their own order.
 
-We learned about localStorage and sessionStorage. At first I made the intro only show once per visit, but then I changed it so it shows every time you open the home page, because I like it as a welcome. I realized that what a website remembers is kind of a design choice too.
+The web as a medium for storytelling
 
-I also made the sticky notes work with the keyboard, so you can use Tab and Enter to open them and Escape to close the popup. I added an outline so you can see where you are. I found out I had removed the outline on one of my buttons by accident before, so I fixed that too.
+What I discovered is that the story isn't only in the words. It's also in how things move and how people interact with them. In my fortune dominoes, the story was in the falling. In my Ouija project, waiting for the spirit to "answer" made it feel a bit mysterious, even though it was just an API. In "My Week in Drinks," my data ended up telling a story about my week that I didn't plan. And in my portfolio, flipping a polaroid to read about Ulaanbaatar, Shanghai and New York feels more personal than just reading a paragraph.
 
-The feedback I got from my classmate was about how I made the intro. It looks hard, but it's actually not that complicated. It's mostly giving each letter a different delay and adding a simple animation.
+How my thinking changed
 
-Semester Reflection
+At first I thought of design and code as two separate things: I'd design something and then figure out how to code it. Now I see they shape each other. Learning something new in code, like animations or custom elements, gave me new ideas for design. Sometimes it went the other way too. I wanted a Charlie and Lola-style intro, so I had to learn how to make it.
 
-At the start I only knew some HTML and CSS. Now I can make layouts with Grid and Flexbox, make my site work on phones, add animations, use APIs, work with data, and make my own HTML elements.
+I also started thinking more about the person using the site. Letting my roommate try my vending machine and having classmates test my portfolio showed me things I couldn't see myself. Making my sticky notes work with the keyboard made me realize interaction isn't only about the mouse.
 
-My portfolio changed a lot from my first idea. I started with a cities section, then changed it to sticky notes of things I've done because it says more about me. I tried fancy fonts but went back to Times New Roman because it looked cleaner. I also cut some ideas, like a guestbook, because they were too much for the time I had.
+What surprised me
 
-The biggest thing I learned is that small details make a website feel like you. My portfolio started really simple and now it feels like my scrapbook. I also learned that letting other people try my site helps a lot. People couldn't find my nav bar at first, so I moved it, and my roommate got confused by my vending machine codes. I wouldn't have noticed those things by myself.
+How much small details matter. A little tilt, a wobble, a handwritten font. These made my site feel like me instead of a template. I was also surprised that things that look hard are often simple. My intro looks complicated, but it's mostly delays and one animation.
 
-I also learned that tiny mistakes can break big things, like one missing } or a div in the wrong place. Debugging was frustrating sometimes, but I got better at finding what was wrong.
+Learning from others
 
-Next, I want to add real screenshots of my projects and maybe show my GitHub projects automatically.
+Seeing my classmates' work helped me a lot. Everyone took the same assignment in really different directions, and it showed me there isn't one right way to do it. Their feedback also changed my site, like where I put my nav bar.
+
+What I want to keep exploring
+
+I want to keep working on my portfolio, add real screenshots of my projects, and maybe pull in my GitHub projects automatically. I'm also curious about making more interactive stories, maybe something where the reader's choices change what happens.
 
 I used W3Schools, MDN and AI when I got stuck, mostly with JavaScript.
